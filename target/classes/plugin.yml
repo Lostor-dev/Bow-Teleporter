@@ -1,0 +1,8 @@
+name: TeleportBow
+version: '1.21.1'
+main: LostorYT.teleportBow.Main
+api-version: '1.21'
+commands:
+  bow:
+    description: создает teleport-bow
+    usage: /<command>

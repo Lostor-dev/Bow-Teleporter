@@ -1,2 +1,28 @@
-# Bow-Teleporter
-Bow teleport player when projectile hit with world
+# 🎯 TeleportBow - Minecraft Plugin
+
+Магический лук для телепортации в Minecraft! Стреляйте стрелой и телепортируйтесь к месту её попадания.
+
+## ✨ Особенности
+- 🔮 Магический лук с зачарованием "Бесконечность"
+- ⚡ Мгновенная телепортация к стреле
+- 🛡️ Нерушимый предмет
+- 🔐 Система прав доступа
+- ⚙️ Легкая настройка
+
+## 🎮 Команды
+| Команда | Описание | Права |
+|---------|----------|-------|
+| `/bow` | Получить магический лук | `teleportbow.get` |
+| *Стрельба из лука* | Автоматическая телепортация | `teleportbow.use` |
+
+## 🛠️ Установка
+1. Скачайте `TeleportBow.jar` из [Releases](https://github.com/YourName/TeleportBow/releases)
+2. Поместите в папку `plugins/` вашего сервера
+3. Перезагрузите сервер или используйте `/reload`
+
+## ⚙️ Конфигурация
+```yaml
+# Права по умолчанию
+permissions:
+  teleportbow.get: op
+  teleportbow.use: true
